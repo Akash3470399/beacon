@@ -1,0 +1,4 @@
+django==5.2.3 # https://www.djangoproject.com/
+django-environ==0.12.0  # https://github.com/joke2k/django-environ
+djangorestframework==3.16.0  # https://github.com/encode/django-rest-framework
+django-extensions==4.1
